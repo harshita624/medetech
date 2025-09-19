@@ -13,7 +13,7 @@ const InsuranceSidebar = ({ sidebarOpen, setSidebarOpen }) => {
 
   const items = [
     { name: "Dashboard", path: "/insurance/dashboard", icon: Home },
-    { name: "Placeholders", path: "/insurance/placeholders", icon: Shield },
+    { name: "Policyholders", path: "/insurance/placeholders", icon: Shield },
     { name: "Claim Verification", path: "/insurance/claims", icon: ClipboardList },
     { name: "Verify Record", path: "/insurance/verify", icon: FileText },
   ];
